@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schnitz Order Status</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7efda;color:#252119;font:1rem system-ui,sans-serif}
+header,main,footer{max-width:88rem;margin:auto;padding:1.5rem clamp(1rem,4vw,4rem)}
+header{border-bottom:1px solid #d9cdb5}
+h1{margin:0;font-size:clamp(2rem,5vw,4rem);letter-spacing:-.045em}
+#store{margin:0 0 .4rem;color:#aa182b;font-weight:700}
+main{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}
+section{background:#fffaf0;border-radius:1rem;overflow:hidden;min-height:12rem}
+h2{margin:0;padding:.85rem 1.2rem;background:#aa182b;color:#fff;font-size:1.35rem}
+section[data-ready] h2{background:#4d5931}
+section p,ul{margin:1rem 1.2rem}
+ul{padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(5rem,1fr));gap:.6rem}
+li{padding:.65rem;background:#f0e5cc;border-radius:.5rem;text-align:center;font-size:1.35rem;font-weight:750;overflow-wrap:anywhere}
+footer{color:#61533f}
+</style>
+<header><p id="store" hidden></p><h1>Order Status</h1></header>
+<main id="orders"></main>
+<footer id="message" role="status">Loading orders…</footer>
+<script type="module" src="./display.js"></script>
+</html>
